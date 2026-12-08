@@ -119,7 +119,7 @@ For Python instead of Node, swap the launcher for the PyPI package, which `uvx` 
 <details>
 <summary><b>Windsurf</b></summary>
 
-`~/.codeium/windsurf/mcp_config.json`. Windsurf calls the field `serverUrl`, not `url`:
+`~/.config/devin/mcp_config.json` for every project, or `.devin/mcp_config.json` in one project. The remote server goes under `serverUrl`:
 
 ```json
 {
@@ -137,11 +137,11 @@ For Python instead of Node, swap the launcher for the PyPI package, which `uvx` 
 <details>
 <summary><b>VS Code</b></summary>
 
-`.vscode/mcp.json` in the workspace:
+`.mcp.json` at the workspace root, or `~/.copilot/mcp-config.json` for every workspace:
 
 ```json
 {
-  "servers": {
+  "mcpServers": {
     "zillow": {
       "type": "http",
       "url": "https://mcp.hasdata.com/mcp?apis=zillow",
